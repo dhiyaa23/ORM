@@ -23,6 +23,7 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
+```
 models.py
 
 from django.db import models
@@ -42,6 +43,7 @@ from django.contrib import admin
 from .models import Car,CarAdmin
 
 admin.site.register(Car, CarAdmin)
+```
 ## OUTPUT
 <img width="776" height="497" alt="webb2" src="https://github.com/user-attachments/assets/977f8bae-a109-403a-bdc1-b53cabfcf03f" />
 
