@@ -27,7 +27,7 @@ models.py
 
 from django.db import models
 from django.contrib import admin
-# Create your models here.
+#Create your models here.
 class  Car(models.Model):
     name = models.CharField(max_length=100)
     model = models.CharField(max_length=100)
